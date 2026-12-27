@@ -51,7 +51,7 @@ kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", versi
 sqldelight = { id = "app.cash.sqldelight", version.ref = "sqldelight" }
 publishing = { id = "com.vanniktech.maven.publish", version = "0.37.0" }
 spotless = { id = "com.diffplug.spotless", version = "6.20.0" }
-wire = { id = "com.squareup.wire", version = "5.4.0" }
+wire = { id = "com.squareup.wire", version = "5.5.1" }
 
 [bundles]
 ktor-client = ["ktor-client-core", "ktor-client-cio", "ktor-client-okhttp"]
